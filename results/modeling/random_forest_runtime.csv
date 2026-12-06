@@ -1,0 +1,5 @@
+stage,seconds,n_forests,notes
+grid,53.53545616700285,271,"270 forests of 300 trees, plus one 100-tree check"
+selected_refit_and_curve,1.9824795000022277,10,"one 300-tree forest per fold, prefixes supply the curve"
+matched_limits,2.9705253330030246,20,"two feature settings, 300 trees, tree limits from the saved file"
+total,58.4884610000081,301,out-of-bag error was not computed

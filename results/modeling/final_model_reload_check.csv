@@ -1,0 +1,11 @@
+experiment,model,file,max_abs_difference
+A,mean_baseline,A_mean_baseline.joblib,0.0
+A,linear_regression,A_linear_regression.joblib,0.0
+A,regression_tree,A_regression_tree.joblib,0.0
+A,random_forest,A_random_forest.joblib,0.0
+A,gradient_boosting,A_gradient_boosting.joblib,0.0
+B,mean_baseline,B_mean_baseline.joblib,0.0
+B,linear_regression,B_linear_regression.joblib,0.0
+B,regression_tree,B_regression_tree.joblib,0.0
+B,random_forest,B_random_forest.joblib,0.0
+B,gradient_boosting,B_gradient_boosting.joblib,0.0

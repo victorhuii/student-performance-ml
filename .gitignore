@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.mplconfig/
+.DS_Store
+*.pyc
+uci320.html

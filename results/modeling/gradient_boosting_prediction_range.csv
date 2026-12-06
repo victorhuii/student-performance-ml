@@ -1,0 +1,3 @@
+experiment,n_oof,y_pred_min,y_pred_max,n_outside_0_20,pct_outside_0_20,n_outside_fold_training_range
+A,519,6.9423138934962605,14.391620756690699,0,0.0,0
+B,519,-0.3471148971819511,17.52935031946202,1,0.1926782273603083,1

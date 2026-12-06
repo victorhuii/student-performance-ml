@@ -1,0 +1,43 @@
+source,estimate_role,model,group_kind,group_level,group_label,n,small_sample,actual_mean,predicted_mean,mae,rmse,mean_signed_error
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,overall,all,All students,519,False,11.79383429672447,11.793795111526583,2.4279583540922247,3.2565535470964746,-3.918519788384325e-05
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,characteristic,F,Female,294,False,12.10204081632653,11.790360421276944,2.3971743331252795,3.1483311655619737,-0.31168039504958633
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,characteristic,M,Male,225,False,11.391111111111112,11.798283106786117,2.4681828081557,3.3927657534518216,0.40717199567500745
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,characteristic,GP,GP,336,False,12.580357142857142,11.791271611169954,2.148703398759875,2.7184604821832528,-0.7890855316871885
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,characteristic,MS,MS,183,False,10.349726775956285,11.7984284236568,2.9406887638827697,4.063040785385248,1.4487016477005112
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,characteristic,U,Urban,358,False,12.162011173184357,11.797048416053558,2.323701224105706,3.007532823186085,-0.36496275713080106
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,characteristic,R,Rural,161,False,10.975155279503106,11.786561055497671,2.6597847673541755,3.751494413038428,0.8114057759945656
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,characteristic,none,No past failures,437,False,12.4324942791762,11.792726428509319,2.209904063534547,2.8845263195383573,-0.6397678506668817
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,characteristic,one_or_more,One or more past failures,82,False,8.390243902439025,11.799490410045435,3.59002817084473,4.772907713163099,3.4092465076064107
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,characteristic,yes,Plans on higher education,462,False,12.16017316017316,11.794043193252529,2.343539931454088,3.1167844248912044,-0.3661299669206298
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,characteristic,no,Does not plan on higher education,57,False,8.824561403508772,11.791784343853145,3.112191884948701,4.221999031338301,2.9672229403443735
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,grade_band,0_9,Final grade 0–9,85,False,6.8352941176470585,11.814956999945483,4.979662882298425,5.882639725668543,4.979662882298425
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,grade_band,10_14,Final grade 10–14,335,False,11.797014925373134,11.790023117729241,1.241461535003389,1.4107935654748442,-0.0069918076438938905
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,mean_baseline,grade_band,15_20,Final grade 15–20,99,False,16.04040404040404,11.788389630784211,4.252014409619831,4.376061518908757,-4.252014409619831
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,overall,all,All students,519,False,11.79383429672447,11.830975495308468,1.9449930562566078,2.6685052551091535,0.03714119858399729
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,characteristic,F,Female,294,False,12.10204081632653,11.972680154121218,1.886757394224308,2.565615386192031,-0.1293606622053131
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,characteristic,M,Male,225,False,11.391111111111112,11.645814741126475,2.0210876546454792,2.79725042362559,0.25470363001536284
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,characteristic,GP,GP,336,False,12.580357142857142,12.517661832788283,1.754066567263051,2.223633689136223,-0.06269531006885937
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,characteristic,MS,MS,183,False,10.349726775956285,10.570174351083232,2.295546609818547,3.3341992711270128,0.22044757512694738
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,characteristic,U,Urban,358,False,12.162011173184357,12.130088813784358,1.769167664606807,2.3544174520597836,-0.03192235939999724
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,characteristic,R,Rural,161,False,10.975155279503106,11.165866377206793,2.335958833962375,3.260208851959056,0.19071109770368705
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,characteristic,none,No past failures,437,False,12.4324942791762,12.402958881569427,1.877514371536434,2.542771232387758,-0.029535397606774573
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,characteristic,one_or_more,One or more past failures,82,False,8.390243902439025,8.782722570966525,2.304605071167778,3.257735733218112,0.3924786685275011
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,characteristic,yes,Plans on higher education,462,False,12.16017316017316,12.100838023773905,1.9326578573542819,2.6456793853443585,-0.059335136399255514
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,characteristic,no,Does not plan on higher education,57,False,8.824561403508772,9.64366868564124,2.044973089464933,2.846769380014308,0.8191072821324676
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,grade_band,0_9,Final grade 0–9,85,False,6.8352941176470585,10.04097254090919,3.3479731743846854,4.542548939064851,3.2056784232621327
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,grade_band,10_14,Final grade 10–14,335,False,11.797014925373134,11.94880146453375,1.25617552789101,1.5787392839255294,0.15178653916061505
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,random_forest_A,grade_band,15_20,Final grade 15–20,99,False,16.04040404040404,12.969142681505126,3.071261358898916,3.3436867574606626,-3.071261358898916
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,overall,all,All students,519,False,11.79383429672447,11.787845904866417,0.8366760429531733,1.3076934019290638,-0.005988391858053548
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,characteristic,F,Female,294,False,12.10204081632653,12.012731188083626,0.8432628426177003,1.3009468049926627,-0.08930962824290649
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,characteristic,M,Male,225,False,11.391111111111112,11.493995801462601,0.8280692913915246,1.3164568509116852,0.10288469035148758
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,characteristic,GP,GP,336,False,12.580357142857142,12.504887959375264,0.7384187419377313,1.126165003575132,-0.07546918348187799
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,characteristic,MS,MS,183,False,10.349726775956285,10.471309673637055,1.0170828907192309,1.587848316637585,0.12158289768077164
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,characteristic,U,Urban,358,False,12.162011173184357,12.156802845650692,0.7533277124737647,1.2001288634142635,-0.005208327533664969
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,characteristic,R,Rural,161,False,10.975155279503106,10.967432334675294,1.022009597683784,1.5198305519507842,-0.007722944827812104
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,characteristic,none,No past failures,437,False,12.4324942791762,12.41572884637872,0.7542131162116144,1.1268143147390315,-0.01676543279748378
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,characteristic,one_or_more,One or more past failures,82,False,8.390243902439025,8.441689253148422,1.276143103758799,2.0141532957599204,0.05144535070939763
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,characteristic,yes,Plans on higher education,462,False,12.16017316017316,12.16879195627344,0.805740567425356,1.2739197866747327,0.00861879610027906
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,characteristic,no,Does not plan on higher education,57,False,8.824561403508772,8.7001779092516,1.087416213020745,1.554594241576421,-0.1243834942571707
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,grade_band,0_9,Final grade 0–9,85,False,6.8352941176470585,7.517196578016406,1.698848022251204,2.491379651586721,0.6819024603693474
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,grade_band,10_14,Final grade 10–14,335,False,11.797014925373134,11.730714661766756,0.6543031610893906,0.8336001527047051,-0.06630026360637749
+pooled_oof,exploratory_pooled_oof_on_tuning_folds,gradient_boosting_B,grade_band,15_20,Final grade 15–20,99,False,16.04040404040404,15.647887917196082,0.7135477316807953,1.1332515129269987,-0.3925161232079583

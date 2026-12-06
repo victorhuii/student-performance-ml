@@ -1,0 +1,13 @@
+experiment,sample,n_rows,n_columns_with_intercept,rank,full_rank,standardized_condition_number
+A,fold_0,415,40,40,True,6.190653729338296
+A,fold_1,415,40,40,True,5.612370254110958
+A,fold_2,415,40,40,True,6.117454759319394
+A,fold_3,415,40,40,True,5.910610998034406
+A,fold_4,416,40,40,True,5.529353992471792
+B,fold_0,415,42,42,True,6.786209061782138
+B,fold_1,415,42,42,True,6.115433873532421
+B,fold_2,415,42,42,True,6.636119196130123
+B,fold_3,415,42,42,True,6.464438168093407
+B,fold_4,416,42,42,True,6.155523113691151
+A,all_training_rows,519,40,40,True,5.785339718997004
+B,all_training_rows,519,42,42,True,6.326580443720627

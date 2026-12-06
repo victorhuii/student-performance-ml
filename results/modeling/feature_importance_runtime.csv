@@ -1,0 +1,4 @@
+stage,seconds,notes
+fold_reconstruction,1.5725959580013296,40 locked fold fits and out-of-fold checks
+permutation,48.52633649999916,"10 repeats, shared row orders, no additional fits"
+total,50.09893245800049,test set was not scored

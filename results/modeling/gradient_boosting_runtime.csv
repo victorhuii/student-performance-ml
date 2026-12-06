@@ -1,0 +1,4 @@
+stage,seconds,n_fits,notes
+grid,17.742680875002407,181,"180 runs of 200 iterations, plus one 50-iteration stage check"
+selected_match,0.11941833300079452,2,"one separate fit per experiment at the selected settings, fold 0"
+total,17.8620992080032,183,shorter grid scores came from staged predictions

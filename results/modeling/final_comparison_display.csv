@@ -1,0 +1,11 @@
+model,experiment,cv_mae,cv_rmse,test_mae,test_rmse,preferred_by_cv,test_rank_by_rmse
+Mean baseline,A,2.428,3.233,2.395,3.173,,5
+Linear regression,A,2.046,2.790,2.156,2.862,,3
+Regression tree,A,2.092,2.792,2.255,2.975,,4
+Random forest,A,1.945,2.646,2.009,2.778,yes,1
+Gradient boosting,A,1.985,2.702,2.047,2.779,,2
+Mean baseline,B,2.428,3.233,2.395,3.173,,5
+Linear regression,B,0.885,1.332,0.765,1.215,,1
+Regression tree,B,0.861,1.427,0.791,1.389,,4
+Random forest,B,0.818,1.285,0.701,1.218,,2
+Gradient boosting,B,0.836,1.270,0.733,1.259,yes,3

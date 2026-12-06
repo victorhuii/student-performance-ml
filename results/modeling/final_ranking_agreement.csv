@@ -1,0 +1,3 @@
+experiment,preferred_by_cv,test_rmse_rank_1,cv_preferred_model_has_best_test_rmse
+A,random_forest,random_forest,True
+B,gradient_boosting,linear_regression,False
