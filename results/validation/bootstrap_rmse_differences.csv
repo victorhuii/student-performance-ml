@@ -1,0 +1,5 @@
+experiment,comparison,observed_rmse_difference,ci_low,ci_high,includes_zero
+A,random_forest minus mean_baseline,-0.39439154743299554,-0.6592605807781595,-0.1554180311584704,False
+A,random_forest minus linear_regression,-0.08358117810786236,-0.24195490805262038,0.06226738760486621,True
+B,gradient_boosting minus linear_regression,0.04412667793828784,-0.11248931258692077,0.15057895479477368,True
+B,gradient_boosting minus mean_baseline,-1.9135935717225625,-2.485651673929686,-1.4502643161902466,False

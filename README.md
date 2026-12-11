@@ -68,7 +68,7 @@ UCI states that this dataset is licensed under the [Creative Commons Attribution
 data/raw/                  original UCI files
 data/processed/            validated Portuguese table
 data/DATA_DICTIONARY.md    column definitions, coding, and timing
-notebooks/                 executed analysis, notebooks 01 through 10
+notebooks/                 executed analysis, notebooks 01 through 12
 src/preprocessing.py       shared loading, splits, and encoder
 results/splits/            frozen train, test, and cross-validation indices
 results/modeling/          cross-validation scores, predictions, and the final comparison
@@ -113,5 +113,9 @@ The executed notebooks, in order, are:
 8. `notebooks/08_final_evaluation.ipynb` locks the preferred models and scores the 130 test rows once.
 9. `notebooks/09_feature_importance.ipynb` computes impurity and permutation importance from the locked settings.
 10. `notebooks/10_subgroup_analysis.ipynb` summarizes the saved predictions by subgroup.
+11. `notebooks/11_extended_analysis.ipynb` adds Lasso, at-risk flagging, logistic regression, zero-grade checks, and bootstrap intervals.
+12. `notebooks/12_validation.ipynb` reproduces the extended results and examines flagging thresholds using training out-of-fold predictions.
+
+To run notebooks 11 and 12, install `requirements-extended.txt`, select that Python environment in Jupyter or VS Code, and run each notebook from top to bottom. Their outputs are saved in `results/extended/` and `results/validation/`, respectively.
 
 The saved outputs are the results used for the report. The files in `results/splits/` remain the project split. The preferred models remain the cross-validation choices in `results/modeling/final_preferred_models.csv`. The test predictions in `results/modeling/final_test_predictions.csv` are the test scores for this project.

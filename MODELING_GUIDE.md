@@ -88,7 +88,7 @@ The snippets above are templates. They are not fitted project results.
 - Numeric columns and ordered scales pass through unchanged, including `G1` and `G2` in Experiment B.
 - Categorical and yes/no columns go through `OneHotEncoder(handle_unknown="ignore", sparse_output=False)`.
 - A category that is absent from the rows used to fit the encoder becomes a row of zeros at transform time. This matters if a rare level is missing from a fold.
-- Every level gets its own column. For a yes/no variable, the two columns add to 1. scikit-learn will still fit a linear regression, but the separate coefficients are not uniquely interpretable. MAE and RMSE are still valid. `drop="first"` cannot be combined with `handle_unknown="ignore"` in this encoder, so the shared pipeline keeps every level.
+- Every level gets its own column. For a yes/no variable, the two columns add to 1. scikit-learn will still fit a linear regression, but the separate coefficients are not uniquely interpretable. MAE and RMSE are still valid. These encoder options can be combined in scikit-learn, but unknown categories would then be indistinguishable from the reference level. The shared tree pipeline keeps every level. Notebooks 04, 08 and 11 instead use `drop="first", handle_unknown="error"` for linear models.
 - The output is a pandas DataFrame. After fitting, `pipeline.named_steps["preprocessor"].get_feature_names_out()` gives the column names.
 - No imputation step is included because the validated table has no missing values.
 - No scaler is included. A linear model can add `StandardScaler` on the numeric columns inside that model's own pipeline if you want it. Fit the scaler inside the pipeline, on the same training rows as the model. Trees do not need it.
