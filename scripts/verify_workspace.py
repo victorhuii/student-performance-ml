@@ -1,8 +1,6 @@
 """Verify frozen artifacts, saved metrics, and the integrated extension."""
 from pathlib import Path
 import sys
-import json
-import hashlib
 import subprocess
 import numpy as np
 import pandas as pd
@@ -72,9 +70,24 @@ assert (thresholds.true_positives + thresholds.false_positives).eq(thresholds.n_
 for _, group in thresholds.groupby('model'):
     group = group.sort_values('threshold')
     assert group.n_flagged.is_monotonic_increasing and group.true_positives.is_monotonic_increasing
-# Compare every original tracked data/results/model/figure byte against HEAD.
-tracked = subprocess.check_output(['git', 'ls-files', 'data', 'results/modeling', 'results/splits', 'figures', 'notebooks'], cwd=ROOT, text=True).splitlines()
-for name in tracked:
-    original = subprocess.check_output(['git', 'show', f'HEAD:{name}'], cwd=ROOT)
-    assert (ROOT / name).read_bytes() == original, f'Original artifact changed: {name}'
-print(f'PASS: raw/clean data, frozen splits, 1,300 original predictions and scores, precision fixes, 12 notebook schemas, extension and validation execution, all 12 reproduction comparisons, threshold counts, and {len(tracked)} unchanged original artifacts.')
+# Check original artifacts against the original analysis commit when it is available.
+original_revision = 'cdaae561389d28d4c3d21c97a199afe109a5b7dc'
+original_available = (ROOT / '.git').exists() and subprocess.run(
+    ['git', 'cat-file', '-e', f'{original_revision}^{{commit}}'],
+    cwd=ROOT, capture_output=True,
+).returncode == 0
+if original_available:
+    tracked = subprocess.check_output(
+        ['git', 'ls-tree', '-r', '--name-only', original_revision, '--',
+         'data', 'results/modeling', 'results/splits', 'figures', 'notebooks'],
+        cwd=ROOT, text=True,
+    ).splitlines()
+    for name in tracked:
+        original = subprocess.check_output(['git', 'show', f'{original_revision}:{name}'], cwd=ROOT)
+        assert (ROOT / name).read_bytes() == original, f'Original artifact changed: {name}'
+    print(f'PASS: {len(tracked)} original artifacts match the original analysis commit.')
+else:
+    print('Skipped original Git artifact comparison because the original commit is unavailable.')
+
+print('PASS: data, saved splits, 1,300 original predictions and scores, flagging metrics, '
+      'notebook schemas and saved execution outputs, 12 saved reproduction comparisons, and threshold counts.')

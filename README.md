@@ -1,5 +1,7 @@
 # Predicting student academic performance
 
+[Final project report](https://docs.google.com/document/d/1iXZnZ5Nt3B-JEPNc8j-V7WM7b3DOGT-y/edit#heading=h.omii8w7a1ueg)
+
 UC Berkeley IEOR 142A, Introduction to Machine Learning and Data Analytics, Fall 2026. Group final project, due December 12, 2026.
 
 The technical analysis is complete. The executed notebooks and the files in `results/` are the project record.
@@ -116,6 +118,6 @@ The executed notebooks, in order, are:
 11. `notebooks/11_extended_analysis.ipynb` adds Lasso, at-risk flagging, logistic regression, zero-grade checks, and bootstrap intervals.
 12. `notebooks/12_validation.ipynb` reproduces the extended results and examines flagging thresholds using training out-of-fold predictions.
 
-To run notebooks 11 and 12, install `requirements-extended.txt`, select that Python environment in Jupyter or VS Code, and run each notebook from top to bottom. Their outputs are saved in `results/extended/` and `results/validation/`, respectively.
+To run notebooks 11 and 12, install `requirements-extended.txt`, select that Python environment in Jupyter or VS Code, and run each notebook from top to bottom. Their outputs are saved in `results/extended/` and `results/validation/`, respectively. For command-line runs, use `python scripts/run_notebooks.py --original` in the first environment, then run `python scripts/run_notebooks.py` and `python scripts/run_notebooks.py --validation` in the second.
 
 The saved outputs are the results used for the report. The files in `results/splits/` remain the project split. The preferred models remain the cross-validation choices in `results/modeling/final_preferred_models.csv`. The test predictions in `results/modeling/final_test_predictions.csv` are the test scores for this project.
